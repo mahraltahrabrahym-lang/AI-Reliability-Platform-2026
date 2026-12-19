@@ -46,15 +46,14 @@ st.info("سيتم إضافة أدوات التقييم واختبارات الم
 st.divider()
 
 st.header("📊 تحليل بيانات النموذج")
-
 if uploaded_file is not None:
     import pandas as pd
-
     df = pd.read_csv(uploaded_file)
 
     st.subheader("معاينة البيانات")
     st.dataframe(df)
 
     st.subheader("معلومات البيانات")
-            st.write("عدد الصفوف:", len(df))
-        st.write("عدد الأعمدة:", len(df.columns))
+    st.write("عدد الصفوف:", len(df))
+    st.write("عدد الأعمدة:", len(df.columns))
+
